@@ -1,0 +1,29 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+    background-color: #151e33;
+    color: white;
+    margin-left: 10%;
+    margin-right: 10%;
+    height: 100%;
+}
+
+h1 {
+    text-align: center;
+    background-color: #1c2b50;
+  color: white;
+  border: none;
+  padding: 1rem 4rem;
+  border-radius: 12px;
+  margin-top: 2.5rem;
+}
+
+.create {
+    background-color: #0b0f1a;
+    border-radius: 25px;
+    padding: 1rem 3rem;
+    box-shadow: 12px 12px 0px #8f8e8e;
+}
